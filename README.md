@@ -4,6 +4,12 @@ Projeto Final de MCEQ 12576 (Métodos de Computação Experimental e Quantitativ
 
 Equipe: Hugo Silva Pinheiro (24012527), Leticia Akemi Sumida (24008474), Luis Gustavo Oliveira da Silva (24011554).
 
+## Documentos
+
+- Artigo final: `docs/artigo/MCEQ_ProjetoFinal_Artigo.pdf` (4 páginas, template ACM).
+- Slides: `docs/slides/MCEQ_ProjetoFinal_Slides.pdf` (11 slides, 16:9).
+- Marcos anteriores: `docs/marco1/`, `docs/marco2/` e `docs/marco3/`.
+
 ## Pergunta de pesquisa
 
 Em revisões de código com pull requests, apresentar a mesma mudança decomposta em duas PRs (B) altera o número de falsos positivos por revisor, em comparação com a mudança emaranhada em uma única PR (A)?
@@ -21,7 +27,7 @@ Em revisões de código com pull requests, apresentar a mesma mudança decompost
 | Licença | CC BY 4.0 (uso acadêmico e redistribuição com atribuição) |
 | Dados usados | Tabela 2 (RQ1) e contagens da Figura 2 (RQ3); Tabela 3 (RQ2) transcrita só como registro |
 | Data de acesso | 01/11/2026 |
-| Pacote complementar | 4TU.ResearchData, DOI 10.4121/uuid:826f7051-35f6-4696-b648-8e56d3ea5931, versão 1. Não respondeu em 01/11/2026; por isso a análise usa as informações publicadas no artigo (detalhes na Ficha de Proveniência) |
+| Pacote complementar | 4TU.ResearchData, DOI 10.4121/uuid:826f7051-35f6-4696-b648-8e56d3ea5931, versão 1. Não respondeu em 01/11/2026; foi baixado em 10/11/2026 e não traz dados por revisor. A análise usa as informações publicadas no artigo (detalhes na Ficha de Proveniência) |
 
 Arquivos em `dados/brutos/` (transcritos do artigo, sem nenhuma edição posterior):
 
@@ -33,7 +39,7 @@ A pasta `data/` traz o pacote complementar dos autores, baixado em 10/11/2026, *
 
 ## Ficha de Proveniência e Medição (Marco 2)
 
-Base: dados publicados em di Biase et al. (2019), um experimento controlado sobre decomposição de pull requests (dados secundários: coletados por outras pessoas, para a pergunta delas). O documento entregue está em `docs/marco2/MCEQ_ProjetoFinal_Marco2.pdf`.
+Base: dados publicados em di Biase et al. (2019), um experimento controlado sobre decomposição de pull requests (dados secundários: coletados por outras pessoas, para a pergunta delas). O documento do Marco 2 está em `docs/marco2/MCEQ_ProjetoFinal_Marco2.pdf`.
 
 | Campo | Resposta da equipe |
 |---|---|
@@ -72,6 +78,8 @@ Base: dados publicados em di Biase et al. (2019), um experimento controlado sobr
 Declaração: o resultado original do artigo para falsos positivos já era conhecido pela equipe quando a VD foi trocada (de defeitos para falsos positivos, por ser a única com reconstrução única); a análise é uma reprodução crítica, não um teste independente. A troca e a mudança de H1 para bilateral estão registradas em `PROTOCOLO.md`.
 
 ## Como reexecutar
+
+Requer Python 3.12 ou superior (testado com 3.14.4).
 
 ```bash
 python -m venv .venv

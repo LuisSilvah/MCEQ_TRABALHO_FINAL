@@ -73,7 +73,7 @@ Arquivo: `docs/slides/decomposicao_de_PRs.pdf` (12 slides). Tempo total alvo: 9 
 
 - Pela estimativa pontual, a cada 100 revisões, cerca de 36 seriam poupadas de um comentário infundado.
 - O IC vai de 3 a 61 em cada 100: de efeito quase nulo a efeito grande. Ou seja, muita incerteza.
-- Defeitos reais encontrados não diferem entre os grupos (p entre 0,27 e 0,74 nas 6 reconstruções possíveis). No artigo original, o tempo de revisão também não diferiu.
+- Defeitos reais encontrados não diferem entre os grupos (p entre 0,27 e 0,74 nas 6 reconstruções possíveis). No artigo original (Tabela 3), o tempo de revisão também não diferiu (p = 0,66). Esse dado não está no nosso artigo; é só contexto, fora da hipótese.
 
 ## Slide 10 — Os limites do resultado (Hugo, 1:30)
 

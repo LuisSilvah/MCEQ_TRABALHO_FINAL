@@ -6,9 +6,20 @@ Equipe: Hugo Silva Pinheiro (24012527), Leticia Akemi Sumida (24008474), Luis Gu
 
 ## Documentos
 
-- Artigo final: `docs/artigo/MCEQ_ProjetoFinal_Artigo.pdf` (4 páginas, template ACM).
-- Slides: `docs/slides/MCEQ_ProjetoFinal_Slides.pdf` (11 slides, 16:9).
-- Marcos anteriores: `docs/marco1/`, `docs/marco2/` e `docs/marco3/`.
+- Artigo final: `docs/artigo/MCEQ_ProjetoFinal_Artigo.pdf` (4 páginas, template ACM; fonte editável em `.docx`).
+- Slides: `docs/slides/decomposicao_de_PRs.pdf` (12 slides, 16:9), com o roteiro de fala em `docs/slides/ROTEIRO_SLIDES.md`.
+- Roteiro do vídeo (máx. 10 min): `ROTEIRO_VIDEO.md`.
+- Protocolo de 1 página: `PROTOCOLO.md`.
+- Orientações da disciplina: `docs/PUCCampinas_MCEQ_RoteiroTFinal.pdf`.
+
+### Marcos
+
+| Marco | Entrega | Conteúdo | Arquivos |
+|---|---|---|---|
+| 1 | 01/11/2026 | Ficha de Hipótese e ideias de fontes de dados | `docs/marco1/MCEQ_ProjetoFinal_Marco1.pdf` e `.docx` |
+| 2 | 13/11/2026 | Ficha de Proveniência e Medição da base escolhida | `docs/marco2/MCEQ_ProjetoFinal_Marco2.pdf` |
+| 3 | 17/11/2026 | Hipótese principal testada; rascunho de Método e Resultados | `docs/marco3/MCEQ_ProjetoFinal_Marco3.pdf` e `.docx` |
+| Final | 01/12/2026 | Artigo (4 páginas), vídeo e slides | `docs/artigo/`, `docs/slides/` |
 
 ## Pergunta de pesquisa
 

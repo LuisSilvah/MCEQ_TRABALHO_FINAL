@@ -7,8 +7,7 @@ Equipe: Hugo Silva Pinheiro (24012527), Leticia Akemi Sumida (24008474), Luis Gu
 ## Documentos
 
 - Artigo final: `docs/artigo/MCEQ_ProjetoFinal_Artigo.pdf` (4 páginas, template ACM; fonte editável em `.docx`).
-- Slides: `docs/slides/decomposicao_de_PRs.pdf` (12 slides, 16:9), com o roteiro de fala em `docs/slides/ROTEIRO_SLIDES.md`.
-- Roteiro do vídeo (máx. 10 min): `ROTEIRO_VIDEO.md`.
+- Slides: `docs/slides/decomposicao_de_PRs.pdf` (12 slides)`.
 - Protocolo de 1 página: `PROTOCOLO.md`.
 - Orientações da disciplina: `docs/PUCCampinas_MCEQ_RoteiroTFinal.pdf`.
 
